@@ -1,4 +1,8 @@
-<<<<<<< HEAD
+# Qualtech
+
+Qualtech-repo
+
+This is my Qualtech Git practical<<<<<<< HEAD
 This is my Qualtech Git practical
 =======
 # Qualtech
